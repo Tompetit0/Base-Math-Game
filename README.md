@@ -1,3 +1,3 @@
 # Math Academy — Algèbre
 
-**Site en ligne : https://test.waino.be**
+**Site en ligne : https://math.waino.be**
