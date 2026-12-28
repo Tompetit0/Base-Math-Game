@@ -74,3 +74,7 @@ Le site est entièrement statique : il suffit de copier `index.html`, `manifest.
 - Autoriser l'affichage du site dans des iframes uniquement pour `coopmaths.fr` et `numbas.mathcentre.ac.uk` si une politique CSP est mise en place.
 - Lors d'une mise à jour des fichiers, incrémenter `VERSION` dans `sw.js`, les paramètres `?v=` dans `index.html` et les imports entre modules JS pour éviter les anciens caches.
 - Les tests et le README ne sont pas nécessaires en production.
+
+---
+
+*Ce projet a été réalisé avec l'aide de l'intelligence artificielle (IA).*
